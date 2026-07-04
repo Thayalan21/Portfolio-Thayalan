@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Thayalan Ramasamy | IoT & Cloud Developer</title>
+<meta name="description" content="Thayalan A/L Ramasamy — IoT developer and cloud-focused software builder. NodeMCU, Arduino, ESP32, Firebase, web & app development." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient-bg" aria-hidden="true">
+  <canvas id="sparksCanvas"></canvas>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="nav-logo"><span class="mark">TR</span> Thayalan Ramasamy
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#achievements" class="nav-link">Achievements</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Let's Talk</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <span class="hero-badge">IoT & Cloud Developer</span>
+      <h1>Thayalan <span class="accent">Ramasamy</span></h1>
+      <p class="hero-role">I build <span id="typed" class="typed"></span><span class="cursor"></span></p>
+      <p class="hero-desc">Computer Science (IoT) undergraduate at UniSZA who loves turning sensors and microcontrollers into fully connected, cloud-backed products — then wrapping them in a web or mobile app people actually enjoy using.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="RESUME.pdf" class="btn btn-outline" download>Download Résumé</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num"><span class="count" data-target="3">0</span><span class="suffix">+</span></div>
+          <div class="stat-label">IoT Systems Built</div>
+        </div>
+        <div>
+          <div class="stat-num"><span class="count" data-target="6">0</span></div>
+          <div class="stat-label">Awards & Medals</div>
+        </div>
+        <div>
+          <div class="stat-num"><span class="count" data-target="4">0</span></div>
+          <div class="stat-label">Leadership Roles</div>
+        </div>
+        <div>
+          <div class="stat-num"><span class="count" data-target="3">0</span></div>
+          <div class="stat-label">Languages Spoken</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- PORTRAIT -->
+  <section id="portrait" class="section portrait-section">
+    <div class="container portrait-layout">
+      <div class="portrait-photo-wrap reveal">
+        <div class="portrait-frame">
+          <img class="portrait-photo" src="Thayalan.jpg" alt="Thayalan A/L Ramasamy" onerror="this.parentElement.classList.add('img-missing')">
+          <div class="img-fallback">Add <strong>Thayalan.jpg</strong> to this folder</div>
+        </div>
+        <div class="portrait-tag">Puchong, Selangor · Malaysia</div>
+      </div>
+
+      <div class="portrait-copy reveal reveal-delay-1">
+        <p class="eyebrow">Meet Thayalan</p>
+        <h2>Hardware guy who <span class="accent">ships software</span>, too.</h2>
+        <p class="portrait-quote">"I like taking a sensor reading on a small board and following it all the way through the cloud into an app someone actually opens."</p>
+        <div class="portrait-tags">
+          <span class="pill on">IoT Developer</span>
+          <span class="pill on">Cloud Enthusiast</span>
+          <span class="pill">Web & App Builder</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section alt-bg">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">About</p>
+        <h2>Who I am</h2>
+        <p>A quick snapshot of the person behind the code and circuits.</p>
+      </div>
+
+      <p class="about-bio reveal">
+        I'm a final-year <strong>Computer Science (Internet Computing / IoT)</strong> undergraduate at
+        <strong>Universiti Sultan Zainal Abidin (UniSZA)</strong>, with a Diploma in Information Technology from
+        Politeknik Ungku Omar. My work sits at the intersection of <strong>embedded hardware and the cloud</strong> —
+        I like taking a sensor reading on a NodeMCU or ESP32 board and following it all the way through MQTT
+        and Firebase into a real mobile or web app someone can actually use. Outside of engineering, I lead
+        as Vice President of my university's Indian Cultural Society and have organised and directed more
+        than ten campus events.
+      </p>
+
+      <div class="fact-grid reveal">
+        <div class="fact"><div class="fact-label">Programme</div><div class="fact-value">B.CS (IoT), UniSZA</div></div>
+        <div class="fact"><div class="fact-label">Focus Areas</div><div class="fact-value">IoT & Cloud Computing</div></div>
+        <div class="fact"><div class="fact-label">Also Building</div><div class="fact-value">Web & Mobile Apps</div></div>
+        <div class="fact"><div class="fact-label">Languages</div><div class="fact-value">English · Malay · Tamil</div></div>
+      </div>
+
+      <div class="focus-grid">
+        <div class="focus-card reveal reveal-delay-1">
+          <div class="focus-icon"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div>
+          <h3>IoT & Embedded Systems</h3>
+          <p>NodeMCU, ESP32, Arduino, and sensor integration — designing devices that sense the real world and act on it.</p>
+        </div>
+        <div class="focus-card reveal reveal-delay-2">
+          <div class="focus-icon"><svg viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div>
+          <h3>Cloud Computing</h3>
+          <p>Getting device data online reliably — MQTT messaging, Firebase Realtime Database, and cloud-connected dashboards.</p>
+        </div>
+        <div class="focus-card reveal reveal-delay-3">
+          <div class="focus-icon"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3M16 3h5v5M14 10l7-7"/></svg></div>
+          <h3>Web & App Development</h3>
+          <p>Turning backend logic into interfaces people enjoy — from Django web apps to Flutter and Android front ends.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section alt-bg">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Skills</p>
+        <h2>What I work with</h2>
+        <p>A working toolkit built through coursework, an internship, and personal projects — sharpest where hardware meets the cloud.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card highlight reveal reveal-delay-1">
+          <div class="skill-card-head">
+            <div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/></svg></div>
+            <h3>IoT & Embedded</h3>
+          </div>
+          <div class="skill-row"><div class="skill-row-top"><span>Arduino & NodeMCU</span><span>Core strength</span></div><div class="skill-track"><div class="skill-fill" data-fill="88"></div></div></div>
+          <div class="skill-row"><div class="skill-row-top"><span>ESP32 / ESP8266</span><span>Core strength</span></div><div class="skill-track"><div class="skill-fill" data-fill="85"></div></div></div>
+          <div class="skill-row"><div class="skill-row-top"><span>Sensor Integration</span><span>Proficient</span></div><div class="skill-track"><div class="skill-fill" data-fill="80"></div></div></div>
+        </div>
+
+        <div class="skill-card highlight reveal reveal-delay-2">
+          <div class="skill-card-head">
+            <div class="ic"><svg viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div>
+            <h3>Cloud & Backend</h3>
+          </div>
+          <div class="skill-row"><div class="skill-row-top"><span>Firebase (Realtime DB, FCM)</span><span>Proficient</span></div><div class="skill-track"><div class="skill-fill copper" data-fill="78"></div></div></div>
+          <div class="skill-row"><div class="skill-row-top"><span>MQTT Messaging</span><span>Proficient</span></div><div class="skill-track"><div class="skill-fill copper" data-fill="72"></div></div></div>
+          <div class="skill-row"><div class="skill-row-top"><span>MySQL / SQL / Oracle VM</span><span>Intermediate</span></div><div class="skill-track"><div class="skill-fill copper" data-fill="65"></div></div></div>
+        </div>
+
+        <div class="skill-card reveal reveal-delay-3">
+          <div class="skill-card-head">
+            <div class="ic"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3M16 3h5v5M14 10l7-7"/></svg></div>
+            <h3>Web & App Dev</h3>
+          </div>
+          <div class="skill-row"><div class="skill-row-top"><span>HTML / CSS / JavaScript</span><span>Proficient</span></div><div class="skill-track"><div class="skill-fill" data-fill="82"></div></div></div>
+          <div class="skill-row"><div class="skill-row-top"><span>Django Framework</span><span>Intermediate</span></div><div class="skill-track"><div class="skill-fill" data-fill="68"></div></div></div>
+          <div class="skill-row"><div class="skill-row-top"><span>Android Studio</span><span>Intermediate</span></div><div class="skill-track"><div class="skill-fill" data-fill="62"></div></div></div>
+        </div>
+
+        <div class="skill-card reveal reveal-delay-1">
+          <div class="skill-card-head">
+            <div class="ic"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+            <h3>Programming Languages</h3>
+          </div>
+          <div class="skill-row"><div class="skill-row-top"><span>Python</span><span>Proficient</span></div><div class="skill-track"><div class="skill-fill" data-fill="80"></div></div></div>
+          <div class="skill-row"><div class="skill-row-top"><span>Java</span><span>Intermediate</span></div><div class="skill-track"><div class="skill-fill" data-fill="65"></div></div></div>
+          <div class="skill-row"><div class="skill-row-top"><span>PHP</span><span>Intermediate</span></div><div class="skill-track"><div class="skill-fill" data-fill="60"></div></div></div>
+        </div>
+
+        <div class="skill-card reveal reveal-delay-2">
+          <div class="skill-card-head">
+            <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div>
+            <h3>Tools & Platforms</h3>
+          </div>
+          <div class="skill-row"><div class="skill-row-top"><span>Git & Visual Studio Code</span><span>Proficient</span></div><div class="skill-track"><div class="skill-fill" data-fill="80"></div></div></div>
+          <div class="skill-row"><div class="skill-row-top"><span>Microsoft Power Automate</span><span>Intermediate</span></div><div class="skill-track"><div class="skill-fill" data-fill="60"></div></div></div>
+          <div class="skill-row"><div class="skill-row-top"><span>Networking Basics & Autopsy</span><span>Intermediate</span></div><div class="skill-track"><div class="skill-fill" data-fill="55"></div></div></div>
+        </div>
+
+        <div class="skill-card reveal reveal-delay-3">
+          <div class="skill-card-head">
+            <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-6"/></svg></div>
+            <h3>Data & AI</h3>
+          </div>
+          <div class="skill-row"><div class="skill-row-top"><span>Data Handling & Analysis</span><span>Intermediate</span></div><div class="skill-track"><div class="skill-fill" data-fill="60"></div></div></div>
+          <div class="skill-row"><div class="skill-row-top"><span>Orange Data Mining</span><span>Intermediate</span></div><div class="skill-track"><div class="skill-fill" data-fill="55"></div></div></div>
+          <div class="skill-row"><div class="skill-row-top"><span>Intro Machine Learning</span><span>Beginner+</span></div><div class="skill-track"><div class="skill-fill" data-fill="45"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Projects</p>
+        <h2>IoT systems I've built</h2>
+        <p>Real hardware-to-cloud builds — sensors, microcontrollers, and the apps that make the data useful.</p>
+      </div>
+
+      <div class="project-grid">
+        <div class="project-card reveal reveal-delay-1">
+          <span class="project-featured">Featured · FYP</span>
+          <div class="project-top">
+            <div class="project-icon"><svg viewBox="0 0 24 24"><rect x="1" y="7" width="18" height="11" rx="2"/><path d="M19 11h2l2 4v2h-4"/><circle cx="6" cy="20" r="2"/><circle cx="14" cy="20" r="2"/><path d="M1 11h18M6 7V4"/></svg></div>
+            <h3>Go-Campus — Smart Shuttle Tracking System</h3>
+            <p class="desc">A campus shuttle tracker for university students: live GPS location and real-time passenger load, viewable from a three-role mobile app (Student, Driver, Admin).</p>
+          </div>
+          <div class="project-body">
+            <ul class="project-feats">
+              <li>ESP32 + GPS module streams live bus location to Firebase</li>
+              <li>IR passenger-counting sensor tracks occupancy at the door</li>
+              <li>Colour-coded capacity indicator per bus (green / yellow / red)</li>
+              <li>MQTT for lightweight, low-latency device-to-cloud messaging</li>
+            </ul>
+            <div class="project-stack">
+              <span class="pill on">ESP32</span><span class="pill on">GPS Neo-6M</span><span class="pill">Firebase</span><span class="pill">MQTT</span><span class="pill">Flutter</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-top">
+            <div class="project-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+            <h3>AI-Assisted PDF Q&A Web App</h3>
+            <p class="desc">Built during my internship at Astiostech Sdn Bhd — a web application that parses uploaded PDF documents and generates contextual answers using an AI API.</p>
+          </div>
+          <div class="project-body">
+            <ul class="project-feats">
+              <li>Backend service handles document parsing and query routing</li>
+              <li>Integrates an AI language model API to generate relevant answers</li>
+              <li>Delivered as part of a live internship project</li>
+            </ul>
+            <div class="project-stack">
+              <span class="pill">Python</span><span class="pill">Django</span><span class="pill">REST API</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-3">
+          <div class="project-top">
+            <div class="project-icon"><svg viewBox="0 0 24 24"><path d="M12 2a9 9 0 0 1 9 9c0 4-2.5 7-6 8.5"/><path d="M12 2C9 6 6 9 6 13a6 6 0 0 0 6 6"/><path d="M12 22v-4M8 17c1.5 1 4 1.5 4 1.5s2.5-.5 4-1.5"/></svg></div>
+            <h3>Vegetable Freshness Detector</h3>
+            <p class="desc">A gas-sensing IoT device that monitors ethylene levels emitted by stored produce and alerts users via a mobile app before food spoils.</p>
+          </div>
+          <div class="project-body">
+            <ul class="project-feats">
+              <li>Gas sensor monitors ethylene concentration in real time</li>
+              <li>Threshold-based push alerts sent to a companion mobile app</li>
+              <li>Aimed at reducing food waste in markets and households</li>
+            </ul>
+            <div class="project-stack">
+              <span class="pill">ESP32</span><span class="pill">Gas Sensor</span><span class="pill">Firebase</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section alt-bg">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Experience</p>
+        <h2>Where I've worked</h2>
+        <p>A short but varied track record — backend development, admin operations, and national digital innovation programmes.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-when">Oct 2022 – Mar 2023</div>
+          <div class="tl-role">Diploma Internship — IT Backend Developer</div>
+          <div class="tl-org">Astiostech Sdn Bhd</div>
+          <div class="tl-desc">Worked in IT backend services, contributing to application development and system support. Built a web application using an AI language model API that could parse uploaded PDF documents and generate relevant answers. Also supported a government-linked project focused on mental well-being and stress reduction.</div>
+        </div>
+        <div class="tl-item reveal reveal-delay-1">
+          <div class="tl-dot"></div>
+          <div class="tl-when">2019 – 2020</div>
+          <div class="tl-role">Temporary Administrative Assistant</div>
+          <div class="tl-org">Setia Didik Book Store</div>
+          <div class="tl-desc">Handled data entry and office operations — entering invoice data accurately, organising documents, maintaining filing systems, and conducting stock checks for inventory accuracy.</div>
+        </div>
+        <div class="tl-item reveal reveal-delay-2">
+          <div class="tl-dot"></div>
+          <div class="tl-when">2015 – 2019</div>
+          <div class="tl-role">Digital Innovator</div>
+          <div class="tl-org">MDEC Malaysia — #mydigitalmaker Initiative</div>
+          <div class="tl-desc">Took part in innovation-focused competitions and events including Young Innovate and the #mydigitalmaker Fair, organised by Malaysia Digital Economy Corporation — building early digital innovation, teamwork, and problem-solving skills.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Achievements</p>
+        <h2>Awards, academics & leadership</h2>
+        <p>Recognition earned across competitions, coursework, and campus leadership roles.</p>
+      </div>
+
+      <div class="ach-tabs reveal">
+        <button class="ach-tab active" data-filter="all">All</button>
+        <button class="ach-tab" data-filter="award">Awards</button>
+        <button class="ach-tab" data-filter="academic">Academic</button>
+        <button class="ach-tab" data-filter="leadership">Leadership</button>
+      </div>
+
+      <div class="ach-grid">
+        <div class="ach-card reveal" data-cat="award">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <div><div class="ach-title">Grand Winner — Young Outliers Game Changer</div><div class="ach-sub">National innovation competition · 2017</div></div>
+        </div>
+        <div class="ach-card reveal" data-cat="award">
+          <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.5 6 22l6-3 6 3-2.2-8.5"/></svg></div>
+          <div><div class="ach-title">Silver Medalist — INNOCOM Event</div><div class="ach-sub">Innovation competition · 2022</div></div>
+        </div>
+        <div class="ach-card reveal" data-cat="award">
+          <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.5 6 22l6-3 6 3-2.2-8.5"/></svg></div>
+          <div><div class="ach-title">Bronze Medalist — FYP Showcase</div><div class="ach-sub">UniSZA · 2026</div></div>
+        </div>
+        <div class="ach-card reveal" data-cat="award">
+          <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.5 6 22l6-3 6 3-2.2-8.5"/></svg></div>
+          <div><div class="ach-title">Gold Medalist — Kabaddi Tournament</div><div class="ach-sub">UMK · 2026</div></div>
+        </div>
+        <div class="ach-card reveal" data-cat="academic">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></div>
+          <div><div class="ach-title">Dean's List — Degree, Sem 2, 4 & 5</div><div class="ach-sub">UniSZA</div></div>
+        </div>
+        <div class="ach-card reveal" data-cat="academic">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></div>
+          <div><div class="ach-title">First Class Diploma — Sem 1–4</div><div class="ach-sub">Politeknik Ungku Omar</div></div>
+        </div>
+        <div class="ach-card reveal" data-cat="academic">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+          <div><div class="ach-title">Animation Course Internship</div><div class="ach-sub">Les Copaque Production · 2 weeks</div></div>
+        </div>
+        <div class="ach-card reveal" data-cat="leadership">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <div><div class="ach-title">Vice President — Indian Cultural Society</div><div class="ach-sub">2024 / 2025</div></div>
+        </div>
+        <div class="ach-card reveal" data-cat="leadership">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <div><div class="ach-title">Vice Director — Election Committee</div><div class="ach-sub">2024 / 2025</div></div>
+        </div>
+        <div class="ach-card reveal" data-cat="leadership">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <div><div class="ach-title">Vice Director — Kabaddi Club</div><div class="ach-sub">2026 / 2027</div></div>
+        </div>
+        <div class="ach-card reveal" data-cat="leadership">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <div><div class="ach-title">Multimedia Technician — Thaalam 8.0 / 9.0</div><div class="ach-sub">Silang Budaya · Jalinan Kasih 8.0</div></div>
+        </div>
+        <div class="ach-card reveal" data-cat="leadership">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <div><div class="ach-title">Vice Director — Blood Donation Campaign</div><div class="ach-sub">Campus initiative</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section alt-bg">
+    <div class="container contact-grid">
+      <div class="contact-lead reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's build something<br><span class="accent">connected.</span></h2>
+        <p>Open to internships, freelance web/app work, and IoT or cloud-related opportunities. Reach out any time — I usually reply within a day.</p>
+        <div class="social-row">
+          <a class="social-btn" href="https://www.linkedin.com/in/thayalanramasamy" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V8h4v1.5A5.99 5.99 0 0 1 16 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a class="social-btn" href="https://instagram.com/thayalan_2109" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          </a>
+          <a class="social-btn" href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a class="social-btn" href="mailto:thayarama21@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <div class="contact-cards reveal">
+          <div class="contact-card">
+            <div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></div>
+            <div><div class="label">Email</div><div class="value">thayarama21@gmail.com</div></div>
+          </div>
+          <div class="contact-card">
+            <div class="ic"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div><div class="label">Phone</div><div class="value">018-662-0573</div></div>
+          </div>
+          <div class="contact-card">
+            <div class="ic"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="label">Location</div><div class="value">Puchong, Selangor, Malaysia</div></div>
+          </div>
+        </div>
+
+        <div class="ref-card reveal">
+          <div class="label">Academic Reference</div>
+          <div class="name">Dr. Siti Sabariah binti Abas</div>
+          <div class="role">Senior Lecturer, Bachelor of Computer Science (Internet Computing) — UniSZA</div>
+          <div class="contact-line">sabariahabas@unisza.edu.my · +60 17-800 1031</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <p><strong>Thayalan A/L Ramasamy</strong> · IoT & Cloud Developer · © 2026</p>
+    <a href="#home" class="back-top">Back to top ↑</a>
+  </div>
+</footer>
+
+<!-- FLOATING SOCIAL BUTTON -->
+<div class="social-fab" id="socialFab">
+  <div class="social-fab-menu">
+    <a class="social-fab-item" href="https://www.linkedin.com/in/thayalanramasamy" target="_blank" rel="noopener">
+      <span class="social-fab-label">LinkedIn</span>
+      <span class="social-fab-icon"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V8h4v1.5A5.99 5.99 0 0 1 16 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>
+    </a>
+    <a class="social-fab-item" href="https://instagram.com/thayalan_2109" target="_blank" rel="noopener">
+      <span class="social-fab-label">Instagram</span>
+      <span class="social-fab-icon"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></span>
+    </a>
+    <a class="social-fab-item" href="https://facebook.com" target="_blank" rel="noopener">
+      <span class="social-fab-label">Facebook</span>
+      <span class="social-fab-icon"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></span>
+    </a>
+    <a class="social-fab-item" href="mailto:thayarama21@gmail.com">
+      <span class="social-fab-label">Email</span>
+      <span class="social-fab-icon"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>
+    </a>
+  </div>
+  <button class="social-fab-toggle" id="socialFabToggle" aria-label="Toggle socials">
+    <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+  </button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
