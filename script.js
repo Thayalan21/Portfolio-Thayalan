@@ -163,12 +163,18 @@ document.addEventListener('DOMContentLoaded', () => {
       if (entry.isIntersecting) {
         const target = entry.target;
         const val = target.getAttribute('data-fill') || 0;
-        requestAnimationFrame(() => { target.style.width = val + '%'; });
+        requestAnimationFrame(() => {
+          target.style.width = val + '%';
+          target.style.opacity = 1;
+        });
         obs.unobserve(target);
       }
     });
-  }, { threshold: 0.3 });
-  skillFills.forEach(el => skillObserver.observe(el));
+  }, { threshold: 0.28 });
+  skillFills.forEach(el => {
+    el.style.opacity = 0.85;
+    skillObserver.observe(el);
+  });
 
   /* ---------- Animated stat counters ---------- */
   const counters = document.querySelectorAll('.count');
@@ -194,6 +200,25 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }, { threshold: 0.5 });
   counters.forEach(el => counterObserver.observe(el));
+
+  /* ---------- Card tilt interaction ---------- */
+  const tiltItems = document.querySelectorAll('.project-card, .focus-card, .skill-card, .ach-card, .contact-card');
+  tiltItems.forEach(card => {
+    card.addEventListener('mousemove', (event) => {
+      const rect = card.getBoundingClientRect();
+      const x = event.clientX - rect.left;
+      const y = event.clientY - rect.top;
+      const rotateY = ((x / rect.width) - 0.5) * 12;
+      const rotateX = ((y / rect.height) - 0.5) * -8;
+      card.style.transform = `translateY(-2px) perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+    });
+    card.addEventListener('mouseleave', () => {
+      card.style.transform = '';
+    });
+    card.addEventListener('mouseenter', () => {
+      card.style.transition = 'transform 0.18s ease';
+    });
+  });
 
   /* ---------- Typed text effect (hero) ---------- */
   const typedEl = document.getElementById('typed');
